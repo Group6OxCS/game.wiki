@@ -1,10 +1,13 @@
+
+## Track Controller
+
 The track is kept track of by the Track Controller Object.
 
 Currently, it has two notable features:
 * A component script, Track Controller, which is the interface to information to do with the track
-* A GameObject Markers which contains all of the track markers in order.
+* A GameObject Markers which contains all of the track marker GameObjects in order (for organisational purposes, mainly).
 
-### Track controller
+### Track Controller Script
 
 The track controller contains an array of the individual marker GameObjects, exposing two ways of interacting with that array:
 
