@@ -15,3 +15,9 @@ The track controller contains an array of the individual marker GameObjects, exp
 * GetNextMarkers(n), which returns an array of the positions of the n next markers the car has yet to visit along the track. (This method hasn't been tested yet)
 
 LastVisited is maintained by detecting collisions between markers and the car's collision box. Each marker has a reference to the Track Controller, so when it detects the car has entered it, it updates the index accordingly.
+
+### Notes
+
+* Currently, the markers need to be created and added manually. Additionally, all of the object references need to be performed manually in the editor (by dragging and dropping). 
+* Adding many track markers at once can be done by locking the inspector (using the lock icon at the top of the pane), then dragging them all at once onto the markers array field in TrackController (Script).
+* The markers are currently rendered as transparent purple blobs. To not render them, one needs to change the alpha value of the TrackMarkerMat material to 0.
