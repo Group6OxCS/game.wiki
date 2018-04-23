@@ -2,7 +2,8 @@ Initially
 =========
  - Go to https://github.com/Group6OxCS/game. In the top-right corner there should be a button labeled fork (make sure you are logged in). Push that button, and wait for the process to finish.
  - Next, if you don't have git installed yet, download it from https://git-scm.com/download
-In the terminal, type `git clone https://github.com/yourusername/game.git` (replace `yourusername` with your username). Once that finishes, you will have a folder named game. Make your changes in that folder.
+In the terminal, type `git clone https://github.com/yourusername/game.git` (replace `yourusername` with your username). Once that finishes, you will have a folder named game.
+ - Navigate into that folder. Execute `git remote add upstream https://github.com/Group6OxCS/game.git`. Make your changes!
 
 Once you have made your changes
 -------------------------------
