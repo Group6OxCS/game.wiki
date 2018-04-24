@@ -8,7 +8,7 @@ In Unity:
 Adding track markers
 --------------------
 
-1. Add as many markers (Trackmarker, the pinkish rondish thing) from the "Prefabs" folder as is needed, and add them as children of the track controller.
+1. Add as many markers (Trackmarker, the pinkish roundish thing) from the "Prefabs" folder as is needed, and add them as children of the track controller.
 
 Notes
 -----
